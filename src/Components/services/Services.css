@@ -1,0 +1,119 @@
+span {
+    color: #0796d6;
+}
+.cards-flex{
+    display: flex;
+}
+
+.card {
+    box-shadow: 0px 0px 7px   #0796d6;
+    border-radius: 20px;
+    width: 300px;
+    height: 350px;
+    line-height: 50px;
+    padding: 30px;
+    padding-top: 20px;
+    border-top: solid 10px #0796d6;
+    border-bottom: solid 20px #0796d6;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 90px;
+}
+p{
+    line-height: 27px;
+}
+.parag{
+    line-height: 22px;
+}
+.card1 {
+    box-shadow: 0px 0px 7px   #0796d6;
+    border-radius: 20px;
+    width: 300px;
+    height: 350px;
+    line-height: 50px;
+    padding: 30px;
+    padding-top: 20px;
+    border-top: solid 10px #0796d6;
+    border-bottom: solid 20px #0796d6;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 30px;
+    /* margin-left: ; */
+}
+.card2 {
+    box-shadow: 0px 0px 7px   #0796d6;
+    border-radius: 20px;
+    width: 300px;
+    height: 350px;
+    line-height: 50px;
+    padding: 30px;
+    padding-top: 20px;
+    border-top: solid 10px #0796d6;
+    border-bottom: solid 20px #0796d6;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 30px;
+    /* margin-left: ; */
+}
+.card3 {
+    box-shadow: 0px 0px 7px   #0796d6;
+    border-radius: 20px;
+    width: 300px;
+    height: 350px;
+    line-height: 50px;
+    padding: 30px;
+    padding-top: 20px;
+    border-top: solid 10px #0796d6;
+    border-bottom: solid 20px #0796d6;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 280px;
+    margin-top: 20px;
+    /* margin-left: ; */
+}
+.card4 {
+    box-shadow: 0px 0px 7px   #0796d6;
+    border-radius: 20px;
+    width: 300px;
+    height: 350px;
+    line-height: 50px;
+    padding: 30px;
+    padding-top: 20px;
+    border-top: solid 10px #0796d6;
+    border-bottom: solid 20px #0796d6;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 30px;
+    margin-top: 20px;
+    /* margin-left: ; */
+}
+.link-card{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+}
+.heading{
+    margin-top:     0px;
+}
+.REALESTATE{
+    background-color: #f7f7f7;
+    /* width: 500px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    padding: 0px 80px;
+    text-align: center;
+    margin-top: 30px;
+}
+.REALESTATE-two{
+    background-color: #f7f7f7;
+    /* width: 500px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    padding: 0px 80px;
+    text-align: center;
+    margin-top: 0px;
+}

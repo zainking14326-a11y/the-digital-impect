@@ -1,0 +1,108 @@
+.portfolio-para{
+    letter-spacing: 2px;
+    margin: 20px 40px;
+}
+.portfolio{
+    background-color:#f7f7f7 ;
+  width:1240px;
+  display:flex;
+  justify-content:space-between;
+  padding:0px 50px;
+}
+.service-card{
+  display:flex;
+  align-items:center;
+  gap:18px;
+
+}
+.service-icon{
+  width:40px;
+  height:40px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.tech-icons{
+  display:flex;
+  gap:80px;
+  margin-left: 50px;
+  margin-top:40px;
+  color:#0796d6;
+  font-size:28px;
+}
+.left-section{
+    padding-top: 50px;
+}
+.monitor{
+  position:relative;
+  width:650px;
+  margin-top: 2px;
+}
+.screen-image{
+  width:500px;
+  height:400px;
+  padding-top: 0px;
+  margin-top: 0;
+  margin-left: 20px;
+}
+
+
+
+.portfolio1{
+  background-color:#f7f7f7 ;
+  /* margin-left: 1000px; */
+  width:1240px;
+  display:flex;
+  justify-content:space-between;
+  padding:0px 50px;
+}
+.service-card1{
+  display:flex;
+  align-items:center;
+  /* gap:18px; */
+
+}
+.service-icon1{
+  width:40px;
+  height:40px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.tech-icons1{
+  display:flex;
+  gap:80px;
+  margin-left: 50px;
+  margin-top:40px;
+  color:#0796d6;
+  font-size:28px;
+}
+.left-section1{
+    /* padding-top: 0px; */
+    display: flex;
+
+
+}
+.main-div{
+    display: flex;
+}
+.industry{
+    padding-left: 200px;
+    /* margin-left: 100px; */
+}
+.monitor1{
+  position:relative;
+  width:650px;
+  /* margin-top: 2px; */
+  display: flex;    
+  /* padding-left: 100px; */
+}
+.screen-image1{
+  width:500px;
+  height:400px;
+  padding-top: 0px;
+  margin-top: 0;
+  margin-left: 20px;
+}
